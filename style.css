@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: linear-gradient(135deg, #1d4ed8, #9333ea);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    margin: 0;
+    padding: 32px 40px;
+    color: #1e293b;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.25);
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        padding: 24px 20px;
+        font-size: 1.5rem;
+    }
+}
